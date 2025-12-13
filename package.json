@@ -1,0 +1,62 @@
+{
+  "name": "node-package-starter-esm",
+  "version": "0.0.0-dev",
+  "license": "MIT",
+  "description": "",
+  "keywords": [],
+  "type": "module",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "default": "./dist/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "npm run eslint && npm run tscheck && npm run test:cov",
+    "test:r": "vitest run",
+    "test:cov": "vitest run --coverage",
+    "test:w": "vitest watch",
+    "lint": "npm run eslint && npm run tscheck",
+    "eslint": "eslint src",
+    "eslint:w": "onchange -i -k \"**/*.ts\" -- \"npm run eslint\"",
+    "eslint:fix": "npm run eslint -- --fix",
+    "tscheck": "tsc --noEmit",
+    "tscheck:w": "npm run tscheck -- --watch",
+    "format:src": "prettier src --write",
+    "build": "sh Taskfile buildMicrobundle5",
+    "lint:w": "run-p tscheck:w eslint:w"
+  },
+  "peerDependencies": {
+    "reflect-metadata": "^0.2.2"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^2.0.0",
+    "@eslint/js": "^9.39.2",
+    "@types/node": "^25.0.1",
+    "@vitest/coverage-v8": "4.0.15",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-plugin-exception-handling": "^1.5.6",
+    "eslint-plugin-import-x": "^4.16.1",
+    "eslint-plugin-only-warn": "^1.1.0",
+    "eslint-plugin-perfectionist": "^4.15.1",
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-typescript-paths": "^0.0.33",
+    "eslint-plugin-unicorn": "^62.0.0",
+    "eslint-plugin-wix-editor": "^3.3.0",
+    "globals": "^16.5.0",
+    "npm-run-all": "^4.1.5",
+    "onchange": "^7.1.0",
+    "prettier": "^3.7.4",
+    "reflect-metadata": "^0.2.2",
+    "simplytyped": "^3.3.0",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.49.0",
+    "vitest": "^4.0.15"
+  }
+}
