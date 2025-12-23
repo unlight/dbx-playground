@@ -27,8 +27,15 @@
     "build": "sh Taskfile buildMicrobundle5",
     "lint:w": "run-p tscheck:w eslint:w"
   },
+  "dependencies": {
+    "eventdbxjs": "^1.4.5",
+    "eventdbxjs-win32-x64-msvc": "^1.4.5"
+  },
   "peerDependencies": {
     "reflect-metadata": "^0.2.2"
+  },
+  "optionalDependencies": {
+    "eventdbxjs-wasm32-wasi": "1.4.5"
   },
   "devDependencies": {
     "@eslint/compat": "^2.0.0",

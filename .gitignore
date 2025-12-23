@@ -54,3 +54,8 @@ reports
 .swc
 *.sublime-project
 *.sublime-workspace
+
+/data/
+/plugin_queue.db/
+/shards/
+/tenant_meta/
