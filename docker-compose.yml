@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  eventdbx:
+    image: thachp/eventdbx:latest
+    container_name: eventdbx
+    ports:
+      - '7070:7070'
+      - '6363:6363'
+    volumes:
+      - ./data:/var/lib/eventdbx
+    # restart:

@@ -26,6 +26,10 @@ it('smoke', () => {
   expect(client).toBeTruthy();
 });
 
+it('create', async () => {
+  await client.create('user', '1', 'user_created');
+});
+
 it('List aggregates', async () => {
   const list = await client.list();
   console.log('readme.spec.ts:31', 'list', list);
@@ -33,11 +37,12 @@ it('List aggregates', async () => {
 
 it('apply event', async () => {
   const user = await client.get('user', '1');
+  const version = (user?.version ?? 0) + 1;
 
   const applyRes = await client.apply('user', '1', 'user_registered', {
     payload: {
       email: 'jaya@example.com',
-      first_name: 'Jaya' + (user.version + 1),
+      first_name: 'Jaya' + version,
       last_name: 'Singh',
     },
   });
