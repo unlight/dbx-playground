@@ -46,7 +46,8 @@ it('user 1 List events for an aggregate', async () => {
   console.log('events items last', events.items?.at(-1));
 });
 
-it('List snapshots with optional aggregate filters', async () => {
-  const sn = await client.snapshots({});
+it.fails('List snapshots with optional aggregate filters', async () => {
+  // node sdk does not expose it (see chatgpt answer)
+  const sn = await client.snapshots();
   console.log('sn', sn);
 });

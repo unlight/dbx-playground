@@ -40,6 +40,7 @@ npx vitest --hideSkippedTests --no-file-parallelism --testTimeout=0 readme.spec.
 ## Assistance
 
 - https://chat.deepseek.com/a/chat/s/588f4077-f44d-42d1-8d9a-670ef65118cd
+- https://chatgpt.com/c/697f8f54-7de0-832f-b8d0-f7c52a1b884c
 
 ## Resources
 
